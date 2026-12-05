@@ -1,0 +1,13 @@
+torch
+torchvision
+tensorboard
+numpy
+scipy
+scikit-learn
+matplotlib
+nltk
+imageio
+tqdm
+transformers==4.57.6
+huggingface-hub==0.36.2
+safetensors
